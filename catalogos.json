@@ -1,6 +1,17 @@
 {
   "filas": [
     {
+      "titulo": "2027",
+      "color": "#2E7D32",
+      "items": [
+        {
+          "titulo": "campaña 4 2027",
+          "img": "https://lh3.googleusercontent.com/d/1s1GeMJhjs7xEMSJ2KCckD7tlJnvYUl9Y=w1000",
+          "link": "https://drive.google.com/file/d/1s1GeMJhjs7xEMSJ2KCckD7tlJnvYUl9Y/view?usp=drive_link"
+        }
+      ]
+    },
+    {
       "titulo": "Catalogos arabela",
       "color": "#2E7D32",
       "items": [
